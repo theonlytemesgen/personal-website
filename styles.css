@@ -201,3 +201,96 @@ a{color:inherit;text-decoration:none}
 @media(max-width:850px){.nav-links{gap:12px}.case-grid{gap:40px}}
 @media(max-width:640px){.case-meta{grid-template-columns:repeat(2,1fr)}.case-grid{grid-template-columns:1fr;gap:32px}.case-aside p{font-size:21px}.case-bottom{gap:15px;flex-wrap:wrap}.cv-section{grid-template-columns:1fr;gap:12px}.cv-toolbar{align-items:flex-start;gap:15px;flex-direction:column}}
 @media print{body{background:#fff;color:#111}.topbar,.footer,.page-hero,.cv-toolbar,.menu-toggle{display:none!important}.cv-page{width:100%;max-width:none;padding:0}.cv-section{break-inside:avoid;padding:13px 0}.cv-section h2{font-size:15px}.cv-item strong{font-size:12px}.cv-item span,.cv-section p{font-size:10px}.cv-footnote{font-size:9px}a{color:#111;text-decoration:none}}
+
+
+/* Personal visual direction — editorial, confident, and less template-like */
+:root{
+  --paper:#fbfaf7;
+  --ink:#20231f;
+  --muted:#777970;
+  --line:#e4e2da;
+  --accent:#3659c9;
+  --soft:#f0efe9;
+  font-family:"DM Sans",Arial,sans-serif;
+}
+body{letter-spacing:-.012em}
+.topbar{height:76px;background:rgba(251,250,247,.94);backdrop-filter:blur(12px);border-bottom-color:#e9e7df}
+.wordmark{font-family:"DM Sans",Arial,sans-serif;font-size:14px;font-weight:700;letter-spacing:-.045em}
+.nav-links{font-size:11px;letter-spacing:.025em;gap:23px}
+.nav-links a{position:relative;padding:8px 0;transition:color .2s}
+.nav-links a.active{color:var(--accent);text-decoration:none}
+.nav-links a.active:after{content:"";position:absolute;left:0;right:0;bottom:1px;height:2px;background:var(--accent)}
+.hero{min-height:610px;padding-top:78px;padding-bottom:110px}
+.hero-copy{max-width:790px}
+.hero .eyebrow,.page-hero>.eyebrow{font-family:"DM Mono",monospace;font-size:10px;letter-spacing:.12em}
+.hero h1{font-family:"Manrope","DM Sans",sans-serif;font-weight:600;font-size:clamp(58px,9vw,106px);line-height:.99;letter-spacing:-.085em;margin:36px 0 28px}
+.hero h1 em{font-family:Georgia,serif;font-weight:400;letter-spacing:-.065em;color:var(--accent)}
+.hero-intro{font-size:15px;line-height:1.9;max-width:535px}
+.hero-intro-small{font-size:13px;color:#85867e}
+.hero-actions{margin-top:35px}
+.button{padding:15px 19px;font-size:11px;letter-spacing:.015em}
+.button-dark{background:var(--accent);color:white}
+.button-dark:hover{background:#243f9a}
+.text-link,.inline-link{font-size:12px}
+.hero-meta{font-family:"DM Mono",monospace;letter-spacing:.045em}
+.intro-strip{background:transparent;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.strip-inner{min-height:86px}
+.strip-label{font-family:"DM Mono",monospace;font-size:9px;letter-spacing:.12em}
+.strip-items{font-size:12px}
+.content-section{padding-top:120px;padding-bottom:120px}
+.section-heading{margin-bottom:54px}
+.heading-main .eyebrow{font-family:"DM Mono",monospace;font-size:9px;letter-spacing:.12em}
+.section-heading h2{font-family:"Manrope","DM Sans",sans-serif;font-weight:600;letter-spacing:-.075em;line-height:1.04}
+.section-heading h2 em{font-family:Georgia,serif;font-weight:400;letter-spacing:-.055em}
+.heading-aside{font-size:12px;max-width:315px}
+.large-copy{font-family:"Manrope",sans-serif;font-size:31px;font-weight:500;letter-spacing:-.055em;line-height:1.28}
+.about-body p,.project-main p{font-size:13px;line-height:1.9}
+.project-list{border-top:0}
+.project-row{position:relative;grid-template-columns:42px minmax(0,1fr) 155px;gap:22px;padding:32px 18px;border-top:1px solid var(--line);border-bottom:0;transition:background .22s,transform .22s}
+.project-row:last-child{border-bottom:1px solid var(--line)}
+.project-row:hover{background:#f2f1eb;transform:translateX(5px)}
+.project-number{font-family:"DM Mono",monospace;color:var(--accent)}
+.project-kicker{font-family:"DM Mono",monospace;font-size:9px;letter-spacing:.1em}
+.project-main h3{font-family:"Manrope","DM Sans",sans-serif;font-size:29px;font-weight:600;letter-spacing:-.06em}
+.project-status{font-family:"DM Mono",monospace;font-size:9px;letter-spacing:.02em}
+.tag-list span{font-family:"DM Mono",monospace;font-size:9px;border:1px solid #deddd5;border-radius:2px;padding:5px 8px;margin:0}
+.round-link{border-color:#c8cbd8;color:var(--accent);border-radius:50%;width:36px;height:36px}
+.round-link:hover{background:var(--accent);border-color:var(--accent);color:white;transform:rotate(45deg)}
+.projects-footer{font-family:"DM Mono",monospace;font-size:9px;letter-spacing:.06em;padding:25px 0}
+.research-band{background:#f0efe9;padding:105px 0}
+.research-band .section-heading h2 em{color:var(--accent)}
+.timeline-item{grid-template-columns:155px 10px 1fr;padding:26px 0}
+.timeline-date{font-family:"DM Mono",monospace;font-size:9px;letter-spacing:.06em}
+.timeline-marker{background:var(--accent)}
+.timeline-content h3{font-family:"Manrope",sans-serif;font-size:17px;font-weight:600;letter-spacing:-.035em}
+.footer{min-height:105px;flex-wrap:wrap;padding-top:18px;padding-bottom:18px}
+.footer-note{font-size:10px}
+.back-top,.copyright{font-family:"DM Mono",monospace;font-size:9px;letter-spacing:.07em}
+.social-links{gap:18px!important}
+.social-link{border:0!important;border-radius:0!important;padding:7px 0!important;font-family:"DM Mono",monospace;font-size:10px!important;letter-spacing:.04em}
+.social-link:hover{background:transparent!important;color:var(--accent);transform:translateY(-2px)}
+.social-link svg{width:16px!important;height:16px!important}
+.page-hero{padding-top:112px;padding-bottom:75px}
+.page-hero h1{font-family:"Manrope","DM Sans",sans-serif;font-weight:600;letter-spacing:-.08em;font-size:clamp(52px,8vw,88px);line-height:1.02}
+.page-hero h1 em{font-family:Georgia,serif;font-weight:400}
+.page-lead{font-size:14px;max-width:570px}
+.case-meta{border-color:var(--line)}
+.case-meta strong{font-family:"Manrope",sans-serif;font-weight:600;letter-spacing:-.025em}
+.case-aside p{font-family:"Manrope",sans-serif;font-size:27px;font-weight:500;letter-spacing:-.05em}
+.cv-section h2{font-family:"Manrope",sans-serif;font-weight:600;letter-spacing:-.04em}
+@media(max-width:850px){
+ .hero{min-height:560px}
+ .project-row{padding-left:10px;padding-right:10px}
+}
+@media(max-width:640px){
+ .hero{min-height:520px;padding-top:55px}
+ .hero h1{font-size:clamp(49px,13vw,68px);letter-spacing:-.08em}
+ .content-section{padding-top:82px;padding-bottom:82px}
+ .section-heading h2{font-size:clamp(38px,10vw,48px)}
+ .project-row{padding:23px 7px;gap:9px}
+ .project-row:hover{transform:none}
+ .project-main h3{font-size:25px}
+ .page-hero{padding-top:82px}
+ .page-hero h1{font-size:clamp(45px,12vw,62px)}
+ .footer{gap:12px}
+}
