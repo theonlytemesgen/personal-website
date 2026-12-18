@@ -60,3 +60,10 @@ if ("IntersectionObserver" in window && !window.matchMedia("(prefers-reduced-mot
     revealObserver.observe(element);
   });
 }
+
+
+/* Keep case studies inside the Projects section of the main navigation. */
+const isCaseStudy = current.startsWith("case-study-");
+if (isCaseStudy) {
+  document.querySelector('.nav-links a[data-page="projects"]')?.classList.add("active");
+}
