@@ -892,3 +892,17 @@ a{color:inherit}
 @media(prefers-reduced-motion:reduce){
  .project-title-link span{opacity:1;transform:none}
 }
+
+
+/* Final visual cleanup: neutralize legacy theme fragments that survived earlier redesigns. */
+body{background-image:none!important;background-color:var(--paper)!important}
+body:before{content:none!important;display:none!important}
+.hero:before,.hero:after{content:none!important;display:none!important}
+.project-row:nth-child(n){background:var(--surface)!important;border-color:var(--line)!important;box-shadow:none!important}
+.project-row:hover{background:var(--surface)!important;border-color:color-mix(in srgb,var(--accent) 45%,var(--line))!important;box-shadow:var(--shadow)!important}
+.wordmark:before{content:none!important;display:none!important}
+.research-band:after{content:none!important;display:none!important}
+@media(max-width:640px){
+ .hero{overflow:visible}
+ .project-row:nth-child(n){background:var(--surface)!important}
+}
