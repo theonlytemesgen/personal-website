@@ -841,3 +841,10 @@ a{color:inherit}
 [data-theme="dark"] .research-band .section-heading h2 em{color:var(--accent)}
 [data-theme="dark"] .social-link{color:var(--ink)!important}
 [data-theme="dark"] .case-limit,[data-theme="dark"] .achievement-note{background:var(--soft)}
+
+.availability{display:inline-flex;align-items:center;gap:7px;color:var(--muted)}
+.availability i{width:6px;height:6px;border-radius:50%;background:var(--accent);display:inline-block}
+.about-grid{grid-template-columns:repeat(12,minmax(0,1fr))}
+.about-grid>.large-copy{grid-column:span 5}
+.about-grid>.about-body{grid-column:span 7}
+@media(max-width:640px){.about-grid>.large-copy,.about-grid>.about-body{grid-column:1/-1}}
