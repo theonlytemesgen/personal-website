@@ -19,3 +19,5 @@ document.querySelectorAll(".nav-links a").forEach((link) => {
 });
 const year = document.querySelector("#year");
 if (year) year.textContent = new Date().getFullYear();
+
+document.querySelector("#print-cv")?.addEventListener("click",()=>window.print());
