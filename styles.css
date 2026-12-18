@@ -848,3 +848,47 @@ a{color:inherit}
 .about-grid>.large-copy{grid-column:span 5}
 .about-grid>.about-body{grid-column:span 7}
 @media(max-width:640px){.about-grid>.large-copy,.about-grid>.about-body{grid-column:1/-1}}
+
+
+/* Project discovery & navigation system */
+.topbar{transition:background .25s ease,border-color .25s ease}
+.nav-links a{padding:10px 0}
+.nav-links a.active:after{bottom:1px}
+.nav-links a:focus-visible,.wordmark:focus-visible,.case-link:focus-visible,.round-link:focus-visible,.switch-card:focus-visible,.route-back:focus-visible{outline:2px solid var(--accent);outline-offset:5px;border-radius:4px}
+.project-title-link{display:inline-flex;align-items:center;gap:9px}
+.project-title-link span{font:400 .55em "DM Sans",sans-serif;color:var(--accent);opacity:0;transform:translate(-5px,5px);transition:opacity .2s,transform .2s}
+.project-row:hover .project-title-link span,.project-title-link:focus-visible span{opacity:1;transform:translate(0,0)}
+.case-link{display:inline-flex;align-items:center;gap:10px;font:600 11px "DM Sans",sans-serif;color:var(--accent);padding:9px 0;border-bottom:1px solid transparent;transition:gap .2s,border-color .2s}
+.case-link:hover{gap:15px;border-color:var(--accent)}
+.case-link span{font-size:15px}
+.project-row .project-side{flex-wrap:wrap}
+.project-row .project-side .round-link{margin-left:auto}
+.case-study-link{margin-top:13px;padding:9px 0}
+.case-route{display:flex;align-items:center;justify-content:space-between;padding-top:20px;padding-bottom:20px;border-bottom:1px solid var(--line);font:10px "DM Mono",monospace;letter-spacing:.08em}
+.route-back{display:inline-flex;align-items:center;gap:10px;color:var(--muted);transition:color .2s,gap .2s}
+.route-back:hover{color:var(--accent);gap:14px}
+.route-back span{font-size:17px;color:var(--accent)}
+.route-current{color:var(--ink);display:flex;align-items:center;gap:12px}
+.route-current span{color:var(--muted);font-size:9px}
+.route-count{color:var(--muted)}
+.route-count i{font-style:normal;color:var(--accent);padding:0 5px}
+.project-switcher{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin:78px 0 34px}
+.switch-card{min-height:170px;padding:25px 28px;border:1px solid var(--line);border-radius:14px;background:var(--surface);display:flex;flex-direction:column;justify-content:space-between;transition:transform .25s,border-color .25s,box-shadow .25s}
+.switch-card:hover{transform:translateY(-4px);border-color:var(--accent);box-shadow:var(--shadow)}
+.switch-next{text-align:right;align-items:flex-end;background:var(--soft)}
+.switch-label{font:10px "DM Mono",monospace;letter-spacing:.09em;color:var(--muted)}
+.switch-card strong{font:700 clamp(21px,3vw,30px) "Manrope","DM Sans",sans-serif;letter-spacing:-.06em;color:var(--ink)}
+.switch-hint{font-size:11px;color:var(--accent)}
+.case-bottom{display:flex;justify-content:space-between;align-items:center;padding-top:24px;border-top:1px solid var(--line)}
+@media(max-width:640px){
+ .case-route{padding-top:16px;padding-bottom:16px}
+ .route-current{display:none}
+ .project-switcher{grid-template-columns:1fr;gap:10px;margin:50px 0 28px}
+ .switch-card{min-height:128px;padding:20px}
+ .case-bottom{gap:18px;align-items:flex-start}
+ .project-row .project-side{align-items:center}
+ .case-link{margin-left:auto}
+}
+@media(prefers-reduced-motion:reduce){
+ .project-title-link span{opacity:1;transform:none}
+}
