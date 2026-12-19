@@ -882,3 +882,10 @@ body:before{content:none!important;display:none!important}
  .hero{overflow:visible}
  .project-row:nth-child(n){background:var(--surface)!important}
 }
+
+
+/* Light-only site: no dark theme or system-preference color switching. */
+:root,html,body{color-scheme:light!important}
+html{background:var(--paper)!important}
+body{background:var(--paper)!important;color:var(--ink)!important}
+input,textarea,select,button{color-scheme:light!important}
